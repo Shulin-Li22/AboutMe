@@ -1,0 +1,23 @@
+type = "card"
+title = "💼 Experience"
+description = "Professional experience."
+
+[[items]]
+title = "Research Intern / Multimodal LLM Algorithm Engineer"
+subtitle = "MiLM Plus, Xiaomi Inc."
+date = "2026.02 - 2026.07"
+content = """
+**Visual Reasoning Enhancement for Multimodal Large Language Models**
+
+**Supervisor:** [Shaojie Zhang](https://zhshj0110.github.io/)
+
+**Roles:** Multimodal LLM Algorithm Engineer, Research Intern, First Author of the resulting paper
+
+**Responsibilities:**
+- Led algorithm design and development for visual reasoning enhancement in multimodal LLMs, covering the full pipeline of data construction, model training, reinforcement learning, and experimental evaluation.
+- Built an automated grounding data generation pipeline and designed a multi-agent annotation framework for automatic annotation of task-relevant visual regions.
+- Conducted post-training of multimodal LLMs via SFT + GRPO, designing grounding reward functions, data filtering strategies, and training procedures.
+- Performed experimental validation and ablation studies across multiple visual reasoning benchmarks, producing a complete research outcome.
+
+**Technical Stack:** PyTorch, Transformers, SFT, GRPO, RLHF/RLVR, Llama-Factory, EasyR1, DeepSpeed, PyTorch DDP, vLLM
+"""

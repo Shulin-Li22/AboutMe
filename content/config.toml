@@ -1,0 +1,59 @@
+[site]
+title = "Shulin Li | 李抒霖"
+description = "Personal academic homepage of Shulin Li, Master's student at Huazhong University of Science and Technology."
+favicon = "/favicon.svg"
+last_updated = "July 2026"
+
+[author]
+name = "Shulin Li"
+title = "Master's Student"
+institution = "Huazhong University of Science and Technology"
+avatar = "/avatar.png"
+
+[social]
+email = "shulin.li027@gmail.com"
+google_scholar = ""
+orcid = "https://orcid.org/0009-0008-8981-0099"
+github = "https://github.com/shulin-li22"
+linkedin = ""
+
+[features]
+enable_likes = false
+enable_one_page_mode = false
+
+[i18n]
+enabled = true
+locales = ["en", "zh"]
+default_locale = "en"
+mode = "auto"
+fixed_locale = "en"
+persist = true
+switcher = true
+
+[i18n.labels]
+zh = "中文"
+en = "English"
+
+[[navigation]]
+title = "Home"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Experience"
+type = "page"
+target = "experience"
+href = "/experience"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"

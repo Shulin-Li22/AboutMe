@@ -1,0 +1,23 @@
+type = "card"
+title = "💼 实习经历"
+description = "实习与工作经历。"
+
+[[items]]
+title = "研究实习生 / 多模态大模型算法工程师"
+subtitle = "小米集团 · 集团技术委员会 · 大模型Plus（MiLM Plus）"
+date = "2026.02 - 2026.07"
+content = """
+**多模态大模型视觉推理增强预研**
+
+**Mentor：** [张少杰（Shaojie Zhang）](https://zhshj0110.github.io/)
+
+**担任角色：** 多模态大模型算法工程师、研究型实习生、成果转化论文第一作者
+
+**工作内容：**
+- 负责多模态大模型视觉推理增强项目的算法设计与研发，完成数据构建、模型训练、强化学习及实验评测全流程。
+- 搭建自动化 Grounding 数据生成流水线，设计多智能体标注框架，实现任务相关视觉区域自动标注。
+- 基于 SFT + GRPO 完成多模态大模型后训练，设计 Grounding Reward、数据过滤策略及训练流程。
+- 在多个视觉推理 Benchmark 上完成实验验证及消融分析，形成完整研究成果。
+
+**相关技术：** PyTorch, Transformers, SFT, GRPO, RLHF/RLVR, Llama-Factory, EasyR1, DeepSpeed, PyTorch DDP, vLLM
+"""

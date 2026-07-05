@@ -1,0 +1,35 @@
+[site]
+title = "李抒霖"
+description = "华中科技大学硕士研究生个人学术主页。"
+last_updated = "2026年7月"
+
+[author]
+name = "李抒霖"
+title = "硕士研究生"
+institution = "华中科技大学"
+
+[social]
+
+[[navigation]]
+title = "首页"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "论文"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "实习经历"
+type = "page"
+target = "experience"
+href = "/experience"
+
+[[navigation]]
+title = "简历"
+type = "page"
+target = "cv"
+href = "/cv"
