@@ -9,6 +9,10 @@
 - 与[伦敦玛丽女王大学（QMUL）](https://www.qmul.ac.uk/)联合培养
 - 获 QMUL **B.Sc. (Engineering) with First Class Honours** 学位
 
+## 📄 论文
+
+- Junyao Ye, Zhen Li, Xi Tang, **Shulin Li**, Shi Liang, Deqing Zou, Hai Jin. **CID: Clean-Seed-Free Backdoor Defense via Counterfactual Invariance for Neural Code Models**. *Proceedings of the ACM on Software Engineering (ISSTA 2026)*, vol. 3, pp. 3660-3682. [DOI: 10.1145/3832251](https://doi.org/10.1145/3832251)
+
 ## 💼 实习经历
 
 **研究实习生 / 多模态大模型算法工程师**，[小米集团 · 大模型Plus（MiLM Plus）](https://www.mi.com/)，*2026.02 - 2026.07*

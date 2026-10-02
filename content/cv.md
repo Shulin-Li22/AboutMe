@@ -9,6 +9,10 @@
 - Joint programme with [Queen Mary University of London (QMUL)](https://www.qmul.ac.uk/)
 - Awarded **B.Sc. (Engineering) with First Class Honours** from QMUL
 
+## 📄 Publications
+
+- Junyao Ye, Zhen Li, Xi Tang, **Shulin Li**, Shi Liang, Deqing Zou, Hai Jin. **CID: Clean-Seed-Free Backdoor Defense via Counterfactual Invariance for Neural Code Models**. *Proceedings of the ACM on Software Engineering (ISSTA 2026)*, vol. 3, pp. 3660-3682. [DOI: 10.1145/3832251](https://doi.org/10.1145/3832251)
+
 ## 💼 Experience
 
 **Research Intern / Multimodal LLM Algorithm Engineer**, [MiLM Plus, Xiaomi Inc.](https://www.mi.com/), *2026.02 - 2026.07*

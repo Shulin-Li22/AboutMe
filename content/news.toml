@@ -1,4 +1,8 @@
 [[news]]
+date = "2026.10"
+content = "Our paper \"CID: Clean-Seed-Free Backdoor Defense via Counterfactual Invariance for Neural Code Models\" is now published in [**Proceedings of the ACM on Software Engineering (ISSTA 2026)**](https://dl.acm.org/doi/10.1145/3832251)."
+
+[[news]]
 date = "2026.06"
 content = "One paper accepted to [**ISSTA 2026**](https://conf.researchr.org/home/issta-2026)! Camera-ready version coming soon."
 

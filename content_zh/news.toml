@@ -1,4 +1,8 @@
 [[news]]
+date = "2026.10"
+content = "论文《CID: Clean-Seed-Free Backdoor Defense via Counterfactual Invariance for Neural Code Models》已正式发表于 [**Proceedings of the ACM on Software Engineering (ISSTA 2026)**](https://dl.acm.org/doi/10.1145/3832251)。"
+
+[[news]]
 date = "2026.06"
 content = "一篇论文被 [**ISSTA 2026**](https://conf.researchr.org/home/issta-2026) 接收！Camera-Ready 版本即将更新。"
 
